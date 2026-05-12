@@ -2,25 +2,32 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <title>API Demo App</title>
+    <title>GovMap API Demo</title>
     <base href="/" />
-
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="icon" type="image/x-icon" href="/favicon.ico" />
-    <link rel="stylesheet" href="/src/styles.scss" />
-    <!-- Start of existing GovMap API import -->
+    <!-- jQuery is required by the GovMap legacy script bundle -->
     <script src="https://code.jquery.com/jquery-1.12.1.min.js"></script>
-    <script
-      defer
-      src="https://dev.govmap.gov.il/govmap/api/govmap.api.js"
-    ></script>
-    <!-- End of existing GovMap API import -->
-    <script type="module" crossorigin src="/govmap-api/assets/index-DsQCYBbo.js"></script>
-    <link rel="stylesheet" crossorigin href="/govmap-api/assets/index-CIasoK86.css">
+    <script type="module" crossorigin src="/govmap-api/assets/index-DvAiKRwJ.js"></script>
+    <link rel="stylesheet" crossorigin href="/govmap-api/assets/index-D1k29QaO.css">
   </head>
   <body>
     <div id="root">
-      <h1>Govmap-API</h1>
+      <header>
+        <h1>GovMap API</h1>
+        <label class="env-picker">
+          Environment:
+          <select id="env-select"></select>
+        </label>
+      </header>
+
+      <section class="search-panel">
+        <input id="search-input" type="text" placeholder="Type to search…" autocomplete="off" />
+        <div id="search-status" class="status"></div>
+      </section>
+
+      <section id="results" class="results"></section>
     </div>
+
   </body>
 </html>

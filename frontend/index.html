@@ -2,24 +2,37 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <title>API Demo App</title>
+    <title>GovMap API Demo</title>
     <base href="/" />
-
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="icon" type="image/x-icon" href="/favicon.ico" />
-    <link rel="stylesheet" href="/src/styles.scss" />
-    <!-- Start of existing GovMap API import -->
+    <!-- jQuery is required by the GovMap legacy script bundle -->
     <script src="https://code.jquery.com/jquery-1.12.1.min.js"></script>
-    <script
-      defer
-      src="https://dev.govmap.gov.il/govmap/api/govmap.api.js"
-    ></script>
-    <!-- End of existing GovMap API import -->
   </head>
   <body>
     <div id="root">
-      <h1>Govmap-API</h1>
+      <header>
+        <h1>GovMap API</h1>
+        <div class="env-controls">
+          <label class="env-picker">
+            <span>Environment:</span>
+            <select id="env-select"></select>
+          </label>
+          <label class="token-viewer">
+            <span>Active token:</span>
+            <input id="token-display" type="text" readonly />
+          </label>
+        </div>
+      </header>
+
+      <section class="search-panel">
+        <input id="search-input" type="text" placeholder="Type to search…" autocomplete="off" />
+        <div id="search-status" class="status"></div>
+      </section>
+
+      <section id="results" class="results"></section>
     </div>
+
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>

@@ -8,17 +8,23 @@
     <link rel="icon" type="image/x-icon" href="/favicon.ico" />
     <!-- jQuery is required by the GovMap legacy script bundle -->
     <script src="https://code.jquery.com/jquery-1.12.1.min.js"></script>
-    <script type="module" crossorigin src="/govmap-api/assets/index-DvAiKRwJ.js"></script>
-    <link rel="stylesheet" crossorigin href="/govmap-api/assets/index-D1k29QaO.css">
+    <script type="module" crossorigin src="/govmap-api/assets/index-LpMJ3Eiq.js"></script>
+    <link rel="stylesheet" crossorigin href="/govmap-api/assets/index-VW5rtXLm.css">
   </head>
   <body>
     <div id="root">
       <header>
         <h1>GovMap API</h1>
-        <label class="env-picker">
-          Environment:
-          <select id="env-select"></select>
-        </label>
+        <div class="env-controls">
+          <label class="env-picker">
+            <span>Environment:</span>
+            <select id="env-select"></select>
+          </label>
+          <label class="token-viewer">
+            <span>Active token:</span>
+            <input id="token-display" type="text" readonly />
+          </label>
+        </div>
       </header>
 
       <section class="search-panel">
